@@ -28,8 +28,11 @@ My work centers on predictable behavior under load and resource constraints, and
 |---------|-------------|------------|-------|
 | [**Pawnec**](https://pawnec.com) | Veterinary practice management | Next.js, Node.js, PostgreSQL, BullMQ | Production |
 | [**VetScribe**](https://ph.pawnec.com/pages/vetscribe) | Analytics and reporting dashboard | React, TypeScript, ApexCharts, FastAPI | Production |
+| [**Pet Pulse**](https://ph.pawnec.com/pages/pet-pulse) | Vet-verified clinical insights dashboard combining veterinary and public health data | — | Production |
 | [**Cerevium**](https://cerevium.com) | Adaptive examination platform | Next.js, NestJS, PostgreSQL, Docker | Production |
+| [**Licensd**](https://licensd.app) | Mock examination platform for board and licensure reviewees | Next.js, Vertex AI | Production |
 | [**DUON**](https://duon.ph) | Indoor BLE wayfinding | Flutter, Situm SDK, Firebase, Cloud Run | Production |
+| **Agri-Planner** | AI-powered farm management and marketplace for the Philippines | React, Stappl AI | In Progress |
 | [**San Sasakay**](https://sansasakay.com) | Crowdsourced transit for Metro Manila | React Native, Fastify, PostgreSQL/PostGIS, WebSockets | MVP |
 | [**Proxima**](https://proxima-sync.vercel.app) | Offline-first peer-to-peer sync SDK | TypeScript, Node.js, Vector Clocks, UDP and TCP | MVP |
 | **Sentri** | Disaster response coordination app | React Native, SQLite, Redux Offline, Node.js | Prototype |
